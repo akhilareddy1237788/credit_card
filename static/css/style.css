@@ -1,0 +1,229 @@
+:root {
+    --bank-navy: #102a43;
+    --bank-blue: #1769aa;
+    --bank-teal: #0f8b8d;
+    --bank-gold: #f9b115;
+    --ink: #1f2933;
+    --muted: #66788a;
+    --surface: #ffffff;
+    --soft: #f4f7fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    color: var(--ink);
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--soft);
+}
+
+.navbar {
+    background: rgba(16, 42, 67, 0.96);
+    box-shadow: 0 6px 18px rgba(16, 42, 67, 0.14);
+}
+
+.nav-link {
+    font-weight: 600;
+}
+
+.hero-section {
+    min-height: 92vh;
+    background:
+        linear-gradient(90deg, rgba(16, 42, 67, 0.92), rgba(15, 139, 141, 0.55)),
+        url("https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&q=80");
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+.hero-overlay {
+    min-height: 92vh;
+}
+
+.section-pad {
+    padding: 72px 0;
+}
+
+.feature-card,
+.form-shell,
+.result-card {
+    background: var(--surface);
+    border: 1px solid rgba(16, 42, 67, 0.08);
+    border-radius: 8px;
+    box-shadow: 0 14px 40px rgba(16, 42, 67, 0.08);
+}
+
+.feature-card {
+    height: 100%;
+    padding: 28px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 44px rgba(16, 42, 67, 0.12);
+}
+
+.feature-card i {
+    color: var(--bank-teal);
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.feature-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.feature-card p,
+.text-muted {
+    color: var(--muted) !important;
+}
+
+.form-shell {
+    padding: 36px;
+}
+
+.form-label {
+    font-weight: 700;
+    color: var(--bank-navy);
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    border: 1px solid #cad6e2;
+    padding: 12px 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--bank-teal);
+    box-shadow: 0 0 0 0.2rem rgba(15, 139, 141, 0.16);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--bank-blue), var(--bank-teal));
+    border: 0;
+    border-radius: 8px;
+    font-weight: 700;
+    padding: 12px 24px;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #12578e, #0c7779);
+}
+
+.stats-panel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.stats-panel div {
+    background: var(--surface);
+    border-left: 5px solid var(--bank-gold);
+    border-radius: 8px;
+    padding: 22px;
+    box-shadow: 0 10px 26px rgba(16, 42, 67, 0.08);
+}
+
+.stats-panel strong {
+    display: block;
+    color: var(--bank-navy);
+    font-size: 28px;
+}
+
+.stats-panel span {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.footer {
+    background: var(--bank-navy);
+    color: #dce8f2;
+    padding: 22px 0;
+}
+
+.result-body {
+    background:
+        linear-gradient(rgba(244, 247, 251, 0.94), rgba(244, 247, 251, 0.94)),
+        url("https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.result-wrapper {
+    padding: 72px 0;
+    min-height: calc(100vh - 132px);
+}
+
+.result-card {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 42px;
+}
+
+.result-icon {
+    font-size: 64px;
+    margin-bottom: 18px;
+}
+
+.result-icon.approved {
+    color: #16803c;
+}
+
+.result-icon.rejected {
+    color: #d64545;
+}
+
+.applicant-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    text-align: left;
+}
+
+.applicant-grid div {
+    background: var(--soft);
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.applicant-grid span {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.applicant-grid strong {
+    color: var(--bank-navy);
+}
+
+.was-validated .form-control:invalid,
+.was-validated .form-select:invalid {
+    border-color: #d64545;
+}
+
+@media (max-width: 768px) {
+    .hero-section,
+    .hero-overlay {
+        min-height: 78vh;
+    }
+
+    .section-pad {
+        padding: 48px 0;
+    }
+
+    .form-shell,
+    .result-card {
+        padding: 24px;
+    }
+
+    .stats-panel,
+    .applicant-grid {
+        grid-template-columns: 1fr;
+    }
+}

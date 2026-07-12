@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Credit Card Approval Prediction System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="/">
+            <i class="fa-solid fa-credit-card me-2"></i>ApprovalAI
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#predict">Predict</a></li>
+                <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero-section">
+    <div class="hero-overlay">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-7">
+                    <h1 class="display-5 fw-bold">Credit Card Approval Prediction System</h1>
+                    <p class="lead mt-3">
+                        A machine learning web application that estimates whether a credit card application is likely to be approved or rejected.
+                    </p>
+                    <a href="#predict" class="btn btn-primary btn-lg mt-3">
+                        <i class="fa-solid fa-chart-line me-2"></i>Start Prediction
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="features" class="section-pad bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-database"></i>
+                        <h3>Data Driven</h3>
+                        <p>Uses demographic, income, occupation, credit history, and loan behavior inputs.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-brain"></i>
+                        <h3>ML Models</h3>
+                        <p>Compares Logistic Regression, Decision Tree, Random Forest, and XGBoost.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h3>Explainable Flow</h3>
+                        <p>Includes preprocessing, metrics, confidence score, and deployment guidance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="predict" class="section-pad">
+        <div class="container">
+            <div class="form-shell">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold">Applicant Details</h2>
+                    <p class="text-muted">Enter customer profile information to get an approval prediction.</p>
+                </div>
+
+                <form id="predictionForm" action="/predict" method="POST" novalidate>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label class="form-label">Gender</label>
+                            <select class="form-select" name="Gender" required>
+                                <option value="">Choose</option>
+                                <option>Male</option>
+                                <option>Female</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Age</label>
+                            <input class="form-control" type="number" name="Age" min="18" max="80" required>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Income Type</label>
+                            <select class="form-select" name="Income Type" required>
+                                <option value="">Choose</option>
+                                <option>Working</option>
+                                <option>Commercial Associate</option>
+                                <option>State Servant</option>
+                                <option>Pensioner</option>
+                                <option>Student</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Annual Income</label>
+                            <input class="form-control" type="number" name="Annual Income" min="0" step="1000" required>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Employment Years</label>
+                            <input class="form-control" type="number" name="Employment Years" min="0" max="60" step="0.5" required>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Education</label>
+                            <select class="form-select" name="Education" required>
+                                <option value="">Choose</option>
+                                <option>High School</option>
+                                <option>Graduate</option>
+                                <option>Post Graduate</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Marital Status</label>
+                            <select class="form-select" name="Marital Status" required>
+                                <option value="">Choose</option>
+                                <option>Single</option>
+                                <option>Married</option>
+                                <option>Separated</option>
+                                <option>Widow</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Housing Type</label>
+                            <select class="form-select" name="Housing Type" required>
+                                <option value="">Choose</option>
+                                <option>House</option>
+                                <option>Apartment</option>
+                                <option>Rented</option>
+                                <option>With Parents</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Number of Children</label>
+                            <input class="form-control" type="number" name="Number of Children" min="0" max="10" required>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Credit History</label>
+                            <select class="form-select" name="Credit History" required>
+                                <option value="">Choose</option>
+                                <option>Good</option>
+                                <option>Average</option>
+                                <option>Poor</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Loan Status</label>
+                            <select class="form-select" name="Loan Status" required>
+                                <option value="">Choose</option>
+                                <option>No Active Loan</option>
+                                <option>Active Loan</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Occupation</label>
+                            <select class="form-select" name="Occupation" required>
+                                <option value="">Choose</option>
+                                <option>IT Staff</option>
+                                <option>Manager</option>
+                                <option>Sales Staff</option>
+                                <option>Teacher</option>
+                                <option>Accountant</option>
+                                <option>Healthcare Staff</option>
+                                <option>Security Staff</option>
+                                <option>Driver</option>
+                                <option>Laborer</option>
+                                <option>Retired</option>
+                                <option>Student</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label class="form-label">Family Members</label>
+                            <input class="form-control" type="number" name="Family Members" min="1" max="15" required>
+                        </div>
+                    </div>
+
+                    <div class="d-grid d-md-flex justify-content-md-end mt-4">
+                        <button id="predictBtn" class="btn btn-primary btn-lg" type="submit">
+                            <span class="btn-text">
+                                <i class="fa-solid fa-magnifying-glass-chart me-2"></i>Predict Approval
+                            </span>
+                            <span class="spinner-border spinner-border-sm d-none" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-pad bg-light">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold">Built for practical credit risk screening</h2>
+                    <p class="text-muted">
+                        The system performs EDA, preprocessing, model comparison, prediction, and deployment documentation in one clean project.
+                    </p>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="stats-panel">
+                        <div><strong>4</strong><span>ML Models</span></div>
+                        <div><strong>13</strong><span>Input Features</span></div>
+                        <div><strong>100%</strong><span>Local Run Ready</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container text-center">
+        <p class="mb-0">Credit Card Approval Prediction System | Flask + Scikit-learn + XGBoost</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

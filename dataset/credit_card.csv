@@ -1,0 +1,41 @@
+Gender,Age,Income Type,Annual Income,Employment Years,Education,Marital Status,Housing Type,Number of Children,Credit History,Loan Status,Occupation,Family Members,Approved
+Male,34,Working,54000,6,Graduate,Married,House,1,Good,No Active Loan,IT Staff,3,Approved
+Female,29,Commercial Associate,72000,4,Post Graduate,Single,Apartment,0,Good,No Active Loan,Manager,1,Approved
+Male,45,Working,38000,12,High School,Married,Rented,2,Average,Active Loan,Sales Staff,4,Rejected
+Female,52,Pensioner,31000,0,High School,Widow,House,0,Good,No Active Loan,Retired,1,Approved
+Male,23,Student,18000,1,Graduate,Single,With Parents,0,Poor,No Active Loan,Student,3,Rejected
+Female,41,State Servant,64000,15,Graduate,Married,House,2,Good,No Active Loan,Teacher,4,Approved
+Male,38,Commercial Associate,91000,9,Post Graduate,Married,House,1,Good,Active Loan,Accountant,3,Approved
+Female,27,Working,26000,3,Graduate,Single,Rented,0,Average,Active Loan,Sales Staff,1,Rejected
+Male,31,Working,48000,5,Graduate,Married,Apartment,1,Average,No Active Loan,Driver,3,Approved
+Female,36,Commercial Associate,84000,8,Post Graduate,Married,House,2,Good,No Active Loan,Manager,4,Approved
+Male,58,Pensioner,24000,0,High School,Married,House,0,Average,Active Loan,Retired,2,Rejected
+Female,33,Working,56000,7,Graduate,Married,Apartment,1,Good,No Active Loan,Healthcare Staff,3,Approved
+Male,49,State Servant,67000,20,Graduate,Married,House,3,Good,No Active Loan,Security Staff,5,Approved
+Female,24,Student,15000,0,Graduate,Single,With Parents,0,Poor,No Active Loan,Student,4,Rejected
+Male,42,Working,35000,10,High School,Separated,Rented,2,Poor,Active Loan,Laborer,3,Rejected
+Female,46,Commercial Associate,76000,11,Graduate,Married,House,1,Good,No Active Loan,Accountant,3,Approved
+Male,28,Working,29500,2,High School,Single,Rented,0,Average,Active Loan,Sales Staff,1,Rejected
+Female,39,State Servant,61000,13,Graduate,Married,House,2,Good,No Active Loan,Teacher,4,Approved
+Male,55,Pensioner,28000,0,High School,Widow,House,0,Average,No Active Loan,Retired,1,Rejected
+Female,30,Commercial Associate,88000,5,Post Graduate,Single,Apartment,0,Good,No Active Loan,Manager,1,Approved
+Male,37,Working,52000,8,Graduate,Married,House,2,Good,No Active Loan,IT Staff,4,Approved
+Female,44,Working,33000,14,High School,Married,Rented,3,Poor,Active Loan,Laborer,5,Rejected
+Male,26,Commercial Associate,69000,3,Graduate,Single,Apartment,0,Good,No Active Loan,Sales Staff,1,Approved
+Female,35,Working,47000,6,Graduate,Married,House,1,Average,No Active Loan,Healthcare Staff,3,Approved
+Male,40,Commercial Associate,99000,10,Post Graduate,Married,House,2,Good,No Active Loan,Manager,4,Approved
+Female,32,Working,25000,4,High School,Single,Rented,1,Poor,Active Loan,Sales Staff,2,Rejected
+Male,47,State Servant,71000,18,Graduate,Married,House,2,Good,No Active Loan,Security Staff,4,Approved
+Female,57,Pensioner,22000,0,High School,Married,House,0,Average,Active Loan,Retired,2,Rejected
+Male,25,Student,16000,0,Graduate,Single,With Parents,0,Poor,No Active Loan,Student,3,Rejected
+Female,43,Commercial Associate,92000,12,Post Graduate,Married,House,1,Good,No Active Loan,Accountant,3,Approved
+Male,50,Working,41000,16,High School,Married,Apartment,2,Average,Active Loan,Driver,4,Rejected
+Female,28,Working,53000,3,Graduate,Single,Apartment,0,Good,No Active Loan,IT Staff,1,Approved
+Male,36,Commercial Associate,78000,7,Graduate,Married,House,1,Good,No Active Loan,Manager,3,Approved
+Female,48,State Servant,59000,19,Graduate,Married,House,2,Good,Active Loan,Teacher,4,Approved
+Male,22,Student,14000,0,High School,Single,With Parents,0,Poor,No Active Loan,Student,4,Rejected
+Female,31,Working,36000,5,Graduate,Single,Rented,0,Average,Active Loan,Sales Staff,1,Rejected
+Male,39,Working,62000,9,Graduate,Married,House,2,Good,No Active Loan,IT Staff,4,Approved
+Female,54,Pensioner,30000,0,High School,Widow,House,0,Good,No Active Loan,Retired,1,Approved
+Male,33,Commercial Associate,82000,6,Post Graduate,Single,Apartment,0,Good,No Active Loan,Accountant,1,Approved
+Female,45,Working,39000,15,High School,Married,Rented,3,Poor,Active Loan,Laborer,5,Rejected
